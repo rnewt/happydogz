@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.happydogz.co.uk/sitemap.xml
+Sitemap: https://happydogz.co.uk/sitemap.xml
